@@ -1,0 +1,5 @@
+name: cidr
+version: 0.1.0
+author: @spacemany2k38
+description: Subnet calculator for IPv4 and IPv6 CIDR blocks
+type: cli-tool
